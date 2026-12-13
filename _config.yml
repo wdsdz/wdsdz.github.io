@@ -1,21 +1,22 @@
 # Basic Information 
 title: Guanyao Mao
-position: 4th Undergraduate
-affiliation: Fudan Univerisity
-subaffiliation: MIT 
-affiliation_link: https://www.fudan.edu.cn/
-subaffiliation_link: https://web.mit.edu/
-affiliation_logo: ./assets/img/spinion.svg
+position: Incoming M.S. Student · Spring 2027
+affiliation: Carnegie Mellon University
+affiliation_link: https://www.cmu.edu/
 email: adiontenasagna@gmail.com
-email2: 22307130309@m.fudan.edu.cn
-address: 220 Handan Road, Yangpu District, Shanghai, 200433
+address: Shanghai, China
 
-description: I am an undergraduate student at Fudan University, advised by Prof. Hao Zhang. Currently, I work with the Computational Design and Fabrication Group (CDFG) at MIT CSAIL, under the supervision of Prof. Wojciech Matusik.During the summer of 2025, I was a visiting student at Stanford University, where I deepened my research experience in machine learning and computational modeling.My research focuses on AI for Science, particularly on developing large language models (LLMs) capable of autonomous scientific reasoning and discovery.I aim to build systems that go beyond being “a Google that can speak,” evolving into intelligent agents that can truly understand, reason, and uncover new scientific principles.Ultimately, I hope to explore how AI can assist in formulating, verifying, and refining scientific axioms, bridging the gap between data-driven intelligence and human scientific insight.
+description: Guanyao Mao is an incoming M.S. student in Electrical and Computer Engineering at Carnegie Mellon University, starting in Spring 2027. His research interests include reliable LLM agents, representation learning, and AI-assisted research evaluation.
+keywords: Guanyao Mao, LLM agents, pretraining, representation learning, AI research, AutoAxiom, GeoPT, AI Review, LoveAgent
+url: https://wdsdz.github.io
+baseurl: ""
+canonical: https://wdsdz.github.io/
 # The option is used to enable the Johns Hopkins template.
 enable_hopkins_logo: false
 
 # The option is used to show the last update time.
-enable_last_update: 2025 11.13
+enable_last_update: true
+last_updated: "2026-12-14"
 
 # Links
 cv_link: ./assets/files/CV_total.pdf
@@ -64,3 +65,4 @@ exclude:
   - README.md
   - LICENSE
   - CNAME
+

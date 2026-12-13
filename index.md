@@ -2,42 +2,74 @@
 layout: homepage
 ---
 
-<h1 id="about-me"></h1>
+<h2 id="about-me" style="margin: 60px 0px 10px;">Short Bio</h2>
 
-<h2 style="margin: 60px 0px 10px;">Short Bio</h2>
+I am an incoming M.S. student in Electrical and Computer Engineering at [Carnegie Mellon University](https://www.cmu.edu/), starting in **Spring 2027**. I received my B.S. in Optoelectronic Information and Engineering from [Fudan University](https://www.fudan.edu.cn/) in **July 2026** and attended Stanford University's IHP Honors Program in summer 2025.
 
-<!-- I am currently a Physics Ph.D. candidate at [Spin-Ion Technologies](https://www.spin-ion.com/) and [Université Paris-Saclay](https://www.universite-paris-saclay.fr/), working under the mentorship of Dr. [Ravelosona dafiné](https://www.spin-ion.com/about-us/), the director of research [CNRS](https://www.cnrs.fr/fr) and CTO of [Spin-Ion Technologies](https://www.spin-ion.com/). -->
+I currently collaborate with **Wei Lab at Fudan University** on geometric pretraining and AI-assisted research evaluation. Previously, I was a Research Assistant in MIT's [Computational Design and Fabrication Group](https://cdfg.csail.mit.edu/) with [Prof. Wojciech Matusik](https://cdfg.csail.mit.edu/wojciech) from **August 2025 to April 2026**, working on AutoAxiom. I also develop **LoveAgent**, a personalized conversational application with retrieval, persistent memory, and evidence-linked interaction records.
 
-I am an undergraduate student at [Fudan University](https://www.fudan.edu.cn/), advised by [Prof. Hao Zhang](https://optics.fudan.edu.cn/2a/11/c39771a469521/page.htm).
-Currently, I work with the Computational Design and Fabrication Group [(CDFG)](https://cdfg.csail.mit.edu) at [MIT CSAIL](https://www.csail.mit.edu/), under the supervision of Prof. [Wojciech Matusik.](https://cdfg.csail.mit.edu/wojciech)
-During the summer of 2025, I was a visiting student at Stanford University, where I deepened my knowledge in machine learning and computational modeling.
+I am interested in AI research opportunities involving reliable LLM agents, representation learning, and the evaluation of scientific evidence. [Download my CV]({{ site.cv_link }}).
 
-## Research Interest
--**AI for Scientific Methodology and Mechanism Inference**
-My research aims to redefine the core paradigm of AI for Science, shifting the focus from Correlation to Mechanism Inference. I am driven to build Autonomous Scientific Discovery Systems that functionally mimic the human scientific mind. This involves integrating the flexibility of Intuition (LLM-driven hypothesis generation) with the rigidity of Formal Theory (mechanistic law refinement). My work tackles the fundamental question of how to enable AI not just to predict outcomes, but to fundamentally understand and correct the underlying governing mechanisms of complex systems.
+## Research Interests
 
--**Neuro-Symbolic Hybrid Architecture for System Rigor**
-I specialize in designing next-generation Neuro-Symbolic Hybrid Architectures to address the inherent limitations of Large Language Models (LLMs) in scientific logic and constraint handling. The core of this effort is the construction of tightly coupled, highly constrained systems that necessitate Simulation-Grounded Verification. This involves developing language interfaces (e.g., AxiomIR) that bridge the LLM's fluidity with the strict requirements of physical constraints, and integrating rigorous physics simulators to ensure that AI-generated mechanistic hypotheses are robust in both logic and physics, thereby establishing Trustworthy Scientific AI.
+- **Reliable LLM agents:** Retrieval, persistent memory, structured state, and evidence tracking for consistent interactions and inspectable decisions.
+- **Representation learning and transfer:** Pretraining and fine-tuning for geometric representations, with controlled ablations and downstream evaluation on physical prediction tasks.
+- **AI-assisted research evaluation:** Relationships between scientific claims and evidence, and the expected contribution and execution cost of additional experiments.
 
--**System Generalization and Optimization in Materials Engineering**
-My research is dedicated to generalizing the principles of autonomous mechanism discovery to complex Engineering System Optimization and Materials Discovery. I focus on how to successfully scale micro-level mechanistic laws (e.g., at the molecular/material level) into macro-level system governing principles. This direction leverages my foundational experience in advanced materials (such as energy systems) and extends into domains like computational catalysis, structural robustness, and mechanistic inference in environmental or biomolecular systems, with the ultimate goal of developing scientific foundation models capable of continuous learning and self-improvement.
-  
-## Honors and Awards
-- **Huatai Securities Science and Technology Scholarship (First Prize)** — Awarded to **top1%** students with exceptional achievements in scientific research and innovation.  
-- **Puyuan Talent Scholarship (Second Prize)** — Recognized for outstanding academic performance and interdisciplinary research potential. **6 Students** of nearly 600 students in my instituition. 
-- **Silver Prize**, *National College Students “Internet Plus” Innovation and Entrepreneurship Competition*, Shanghai Division, 2025  
-- **Top10 Students Award**, *School of Information Science and Engineering*, Fudan University — For academic excellence and community contribution.  
-- **Outstanding Student Cadre**, Fudan University, 2023 — Recognition of leadership and service in student organizations.  
-- **H Prize**, *Mathematical Contest in Modeling (MCM)*, 2024
+<h2 id="research">Research Experience</h2>
 
+### Wei Lab, Fudan University
 
-## Know more about Me
-- Outside the lab and lecture halls, I'm all about pushing limits and finding balance through sports and music. I'm a nationally certified Class 2 half-marathon runner (pb: 34:40 for 10KM and 16:50 for 5Km) — running has taught me discipline, patience, and how to stay calm when things get tough (much like debugging code at 3 AM, opps). On weekends, you'll probably find me on the tennis court, where I've learned that the best comebacks happen one point at a time.( I love Carlos Alcaraz! I also play table tennis and my favorite is Fan Zhendong). When I need to unwind, I sit behind a drum kit. There's something incredibly satisfying about turning rhythm and energy into sound — it's my way of recharging after long days of thinking about simulations and models. As Neil Peart once said, 'If you've got a problem, take it out on a drum.'Growing up in Yunnan gave me an appreciation for nature, good food (especially spicy rice noodles, I will treat you once you come to my hometown), and staying grounded no matter where life takes me. I'm always up for a run, a tennis match, or just grabbing coffee to chat about life, sports, or random ideas. Feel free to reach out!
+**Research Collaborator · May 2026–Present**<br>
+*GeoPT and AI Review*
 
-{% include_relative _includes/publications.md %}
+- **GeoPT:** Implemented and evaluated pretraining variants using stochastic transport trajectories and additional spatial probes for downstream physical-simulation tasks.
+- Conducted a **2×2 controlled ablation** of transport dynamics and probe supervision, using matched experimental protocols and repeated fine-tuning runs to assess downstream transfer.
+- **AI Review:** Formulated a framework for ranking requests for additional experiments by expected gains in claim support and execution cost. Designed claim–evidence representations and contribution calculations to account for overlapping evidence and compare hypothetical experimental outcomes.
+
+### MIT Computational Design and Fabrication Group
+
+**Research Assistant · August 2025–April 2026**<br>
+*Advisor: Prof. Wojciech Matusik · AutoAxiom*
+
+- Co-developed **AutoAxiom**, a research prototype for LLM-guided symbolic rule search, integrating candidate generation, constraint checks, repair, and simulation.
+- Designed **AxiomDSL and AxiomIR** representations for candidate rules and domain context, with conversion routines supporting structured editing and evaluation.
+- Integrated domain-specific simulators and experiment logging to track candidate revisions, verification feedback, and simulation outcomes, and to inform subsequent proposal rounds.
+
+### ZhangLab, Fudan University
+
+**Research Assistant · March 2023–July 2025**<br>
+*Advisor: Prof. Hao Zhang · Retrieval-Augmented Question Answering*
+
+- Built a retrieval-augmented question-answering pipeline over **2,000+ materials-science documents**, integrating document indexing and retrieval with LLM generation.
+- Implemented a multiple-choice evaluation workflow to assess model accuracy on domain-specific questions.
 
 {% include_relative _includes/projects.md %}
 
+{% include_relative _includes/publications.md %}
+
+<h2 id="skills">Technical Skills</h2>
+
+- **Programming & ML:** Python, PyTorch, OpenVINO.
+- **Model training:** Neural-network pretraining, fine-tuning, representation learning, and transfer learning.
+- **Experimental evaluation:** Controlled ablation studies, multi-seed comparisons, and downstream evaluation.
+- **LLM systems:** Retrieval-augmented generation, agent workflows, persistent memory, screenshot parsing, and LLM evaluation.
+- **Research tools:** Overleaf / LaTeX and scientific simulation workflows.
+
+## Honors and Competitions
+
+- **Huatai Securities Science and Technology Scholarship — First Prize.**
+- **Puyuan Talent Scholarship — Second Prize.**
+- **Haoersai Science & Technology Scholarship.**
+- **Silver Prize, Internet Plus Innovation and Entrepreneurship Competition, Shanghai Division, 2024.** Team Lead and Project Lead for the photovoltaic–thermoelectric hybrid energy system.
+- **H Award, Mathematical Contest in Modeling, 2024.** Led the development of a submarine search-and-rescue model using Bayesian optimization.
+- **Top 10 Students; Outstanding Student (2024); Outstanding Student Cadre (2023); Outstanding Student Award, School of Information Engineering and Science**, Fudan University.
+
+## Outside Research
+
+I enjoy distance running, tennis, table tennis, and playing the drums.
+
 {% include_relative _includes/contact.md %}
+
 
 

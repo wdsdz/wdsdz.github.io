@@ -1,28 +1,14 @@
 main:
+  - title: "LoveAgent — Personalized Conversational Agent"
+    project_short: AI Project
+    project: "2026–Present"
+    abstract: "Developed a relationship-coaching application integrating retrieval-augmented generation, screenshot parsing, and streaming responses, with persistent memory scoped by account, session, and case. Implemented evidence-linked user profiles, conversation-consistency checks, and action/outcome records to support follow-up interactions and periodic reviews."
 
-  - title: Thermoelectric Property Transport Calculations of Three-Dimensional Topological Material Te
-    authors: Guanyao Mao
-    project_short: Research project
-    project: "This project focuses on bulk tellurium materials with triangular lattice van der Waals molecular chain structures, calculating the electrical and mechanical physical properties of three-dimensional bulk tellurium, and exploring its potential applications in the field of thermoelectric conversion."
-    pdf: 
-    web: 
-    image: ./assets/files/Te.jpg
-    notes: 
-
-  - title: Application of Large Language Model-Based Agents in Perovskite and Thermoelectric Material Research
-    authors: Guanyao Mao, Yuqian Zhang, Yun Wang
-    project_short: Research Project and to be submitted
-    project: "This project is based on large language model (LLM) technology and focuses on automated knowledge extraction from open-source perovskite scientific literature and related material property data to build a perovskite intelligent agent."
-    pdf: 
-    web:
-    image: ./assets/files/TE_agent.jpg
-    notes:
-
-  - title: "Concentrated Photovoltaic-Thermal Hybrid Solar Cell"
+  - title: "Photovoltaic–Thermoelectric Energy Harvesting Project"
     authors: Guanyao Mao, Yuqian Zhang, Ruixiao Lian, Hao Zhang
-    project_short: Products and Patent
-    project: "This project utilizes Fresnel lenses and magnesium-based thermoelectric materials to achieve all-angle utilization of solar energy."
-    pdf: 
-    web:
+    project_short: Innovation Project
+    project: "Team Lead · Patent Application"
+    abstract: "Designed a hybrid energy system integrating Fresnel light concentration with thermoelectric recovery of solar-cell waste heat."
     image: ./assets/files/Cell.jpg
-    notes:
+    notes: "Chinese invention patent application 202410987613.3 (pending): Concentrated photovoltaic-thermoelectric hybrid power generation device and method."
+

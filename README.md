@@ -1,5 +1,5 @@
-# songchen.github.io
-Song Chen's homepage
+# wdsdz.github.io
+Guanyao Mao's academic homepage
 
 [![LICENSE](https://img.shields.io/github/license/yaoyao-liu/minimal-light?style=flat-square&logo=creative-commons&color=EF9421)](https://github.com/yaoyao-liu/yaoyao-liu.github.io/blob/main/LICENSE)
 
@@ -7,8 +7,8 @@ This is the latest version of my homepage's source code. Feel free to use and sh
 <br />
 
 The academic homepage consists of two parts:
-- [Academic Homepage](https//:songchen.science) used for the academic resume.
--[Personal Blog](https//songchen.science/blog) used as a Technical Memorandum.
+- [Academic Homepage](https://wdsdz.github.io/) presents my research experience, projects, publications, and CV.
+- The homepage content is maintained in `index.md`, `_config.yml`, and `_data/`. The downloadable CV is `assets/files/CV_total.pdf`.
 
 ### Using Locally with Jekyll
 
@@ -92,3 +92,4 @@ This project uses the source code from the following repositories:
 * [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io)
 
 * [yaoyao-liu homepage](https://github.com/yaoyao-liu/yaoyao-liu.github.io)
+

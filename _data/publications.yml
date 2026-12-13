@@ -1,8 +1,8 @@
 main:
   - title: "Massive discovery of crystal structures across dimensionalities by leveraging vector quantization"
-    authors: "ZiJie Qiu, Luozhijie Jin, Zijian Du, Hongyu Chen, <strong>Guanyao Mao</strong>, Yan Cen, Siqi Sun, Yongfeng Mei, Hao Zhng"
+    authors: "ZiJie Qiu, Luozhijie Jin, Zijian Du, Hongyu Chen, <strong>Guanyao Mao</strong>, Yan Cen, Siqi Sun, Yongfeng Mei, Hao Zhang"
     conference_short: 
-    conference: NPJ Computational Materials, 2024
+    conference: npj Computational Materials, 2025
     pdf: /assets/files/VQCrystal.pdf
     page:
     bibtex: 
@@ -10,24 +10,14 @@ main:
     citation: 
     notes:
 
-  - title: "Beyond Parameter Optimization: Axiom-Level Search with Machine-Checkable Physical Constraints" 
-    authors: "<strong>Guanyao Mao</strong>, Zhiyang Dou, Benjamin Tod Jones, Wojciech Matusik"
-    conference_short: 
-    conference: Undereview NeurIPS2026
-    pdf: /assets/files/ICML2026_AutoAxiom (3).pdf
-    page:
-    bibtex: 
-    image: ./assets/files/AutoAxiom.png
-    citation: 
-    notes:
-
   - title: "CTGNN: Crystal Transformer Graph Neural Network for Crystal Material Property Prediction"
     authors: "Zijian Du, Luozhijie Jin, <strong>Guanyao Mao</strong>, Hongyu Chen, Yan Cen, Yongfeng Mei, Hao Zhang"
     conference_short: 
-    conference: Preprint
+    conference: Preprint, 2025
     pdf: /assets/files/CTGNNv1.pdf
     page:
     bibtex: 
     image: ./assets/files/CTGNN.jpg
     citation: 
     notes:
+

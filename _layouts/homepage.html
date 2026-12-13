@@ -5,19 +5,19 @@
 
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-    <meta name="description" content="{{ site.title }}">
+    <meta name="description" content="{{ site.description | escape }}">
     <meta name="keywords" content="{{ site.keywords }}">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="{{ site.title }} | {{ site.affiliation }}">
     <meta property="og:url" content="{{ site.canonical }}">
     <meta property="og:site_name" content="{{ site.title }} | {{ site.affiliation }}">
-    <meta property="og:description" content="{{ site.description }}">
+    <meta property="og:description" content="{{ site.description | escape }}">
     <meta property="og:locale" content="default">
     <meta property="og:image" content="{{ site.avatar }}">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="{{ site.title }} | {{ site.affiliation }}">
-    <meta name="twitter:description" content="{{ site.description }}">
+    <meta name="twitter:description" content="{{ site.description | escape }}">
     <meta name="twitter:image" content="{{ site.avatar }}">
 
     <link rel="canonical" href="{{site.canonical}}"/>
@@ -60,7 +60,7 @@
     
     <div class="topnav">
 
-      <a href="{{ site.affiliation_link }}"><img width="190" src="{{ site.affiliation_logo }}"></a>
+      <a class="brand" href="./#about-me">{{ site.title }}</a>
 
       <div id="myLinks">
       {% include navigation.md %}
@@ -116,11 +116,11 @@
         <br>
         {% endif %}
         {% if site.address %}
-        <a href="{{ site.address_link }}" rel="noopener"><autocolor>{{ site.address }}</autocolor></a>
+        <autocolor>{{ site.address }}</autocolor>
         <br>
         {% endif %}
         {% if site.email %}
-        <email>{{ site.email }}</email>
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
         {% endif %}
         {% if site.email2 %}
         <br>
@@ -176,15 +176,7 @@
       <br>
 
       {% if site.enable_last_update %}
-      <small>Last Update:
-            <script>
-              const monthNames = ["January", "Februray", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"
-              ];
-              var modiDate = new Date(document.lastModified);
-              var showAs = modiDate.getDate() + ". " + monthNames[modiDate.getMonth()] + " " + modiDate.getFullYear();
-              document.write(showAs);
-            </script>
-      </small> 
+      <small>Last updated: {{ site.last_updated }}</small>
       {% endif %}
 
       {% if site.footnote %}
@@ -198,6 +190,7 @@
       {% if site.clustrmaps_id %}
       <div style="width:300px; pointer-events: none;">
       <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=LTWZqBYr9s2OPIQ_fArLjKld7T2K1HlQjSmT1yWWXlE"></script>
+      </div>
       {% endif %}
       
       </section>
@@ -221,3 +214,4 @@
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
   </body>
 </html>
+
